@@ -1,0 +1,29 @@
+name: Verify research reference
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r requirements-verified.txt
+      - run: sha256sum -c quantum_amm_qbs/SHA256SUMS.txt && sha256sum -c experiments/SHA256SUMS.txt
+      - run: python -m unittest -v test_quantum_market.py
+        working-directory: quantum_amm_qbs
+      - name: Regenerate synthetic verification in isolated directory
+        run: |
+          cp -a quantum_amm_qbs "$RUNNER_TEMP/qamm"
+          cd "$RUNNER_TEMP/qamm"
+          python run_verification.py
+          python -c 'import json; assert json.load(open("verification_report.json"))["amm_100_qubit_audit"]["all_checks_passed"] is True'
+      - run: git diff --exit-code

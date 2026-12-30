@@ -1,0 +1,4 @@
+# Versions used in the 2026-12-30 local verification; not a transitive lock.
+numpy==2.3.5
+scipy==1.17.0
+pandas==2.2.3

@@ -1,0 +1,6 @@
+{
+  "program": "wait_sync 4\nwait 4\nstop",
+  "waveforms": {},
+  "weights": {},
+  "acquisitions": {}
+}
