@@ -1,0 +1,56 @@
+{
+  "momentum_then_liquidity_plus_plus_joint": 0.39999999999999986,
+  "liquidity_then_momentum_plus_plus_joint": 0.32499999999999984,
+  "final_momentum_plus_after_ML": 0.5,
+  "final_momentum_plus_after_LM": 1.0,
+  "classical_memory_baseline_ML": 0.4,
+  "classical_memory_baseline_LM": 0.325,
+  "bell_chsh_entangled_simulated": {
+    "chsh_s": 2.82842712474619,
+    "abs_chsh_s": 2.82842712474619,
+    "classical_local_bound": 2.0,
+    "tsirelson_bound": 2.8284271247461903,
+    "violates_bell_chsh": true
+  },
+  "bell_chsh_classical_diagonal": {
+    "chsh_s": 1.4142135623730951,
+    "abs_chsh_s": 1.4142135623730951,
+    "classical_local_bound": 2.0,
+    "tsirelson_bound": 2.8284271247461903,
+    "violates_bell_chsh": false
+  },
+  "leggett_garg_k3_simulated": {
+    "k3": 1.5,
+    "c12": 0.5000000000000002,
+    "c23": 0.5000000000000002,
+    "c13": -0.49999999999999967,
+    "macrorealist_bound": 1.0,
+    "quantum_max": 1.5,
+    "violates_macrorealism": true
+  },
+  "exact_trade_charge_b2": 0.010621048888725726,
+  "directional_price_b2": 0.0098687660112452,
+  "central_finite_difference_b2": 0.009868766004395013,
+  "hs_truthful_report_regret": 0.15,
+  "ic_pauli_brier_regret": 0.016666666666666666,
+  "qualified_loss_bound_b2_ln2": 1.3862943611198906,
+  "murphy_mixed_target_check": {
+    "qbs_exact": 0.29079141033425615,
+    "reliability": 0.1787118295970654,
+    "resolution": 0.004410958744677089,
+    "uncertainty": 0.11649053948186805,
+    "pure_limit_linear_entropy": 0.49361584257393354,
+    "within_bin_dispersion": 2.754079820473747e-32,
+    "reconstructed_qbs": 0.2907914103342564,
+    "identity_error": 2.220446049250313e-16
+  },
+  "qls_lmsr_check": {
+    "b0": 50.0,
+    "adapted_b": 54.4,
+    "overround": 0.20679541397042933,
+    "expected_overround_alpha_d_svn": 0.20679541397042944,
+    "gradient_fd_error": 0.0,
+    "sampled_loss": 4.393349260542273,
+    "constant_bound_b0_ln4": 69.31471805599453
+  }
+}
